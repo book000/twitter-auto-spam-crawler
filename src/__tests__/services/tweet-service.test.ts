@@ -83,6 +83,7 @@ describe('TweetService', () => {
         url: 'https://x.com/testuser1/status/123456789',
         tweetText: 'Test tweet content',
         tweetHtml: '<span>Test tweet content</span>',
+        // eslint-disable-next-line unicorn/prefer-dom-node-html-methods -- getHTML() unsupported in jsdom and older userscript browsers
         elementHtml: article1.innerHTML,
         screenName: 'testuser1',
         tweetId: '123456789',

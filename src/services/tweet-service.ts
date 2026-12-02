@@ -110,11 +110,13 @@ export const TweetService = {
       const tweetId = tweetUrlMatch[2]
 
       const tweetHtml = cachedElements.textElement
-        ? cachedElements.textElement.innerHTML
+        ? // eslint-disable-next-line unicorn/prefer-dom-node-html-methods -- getHTML() unsupported in jsdom and older userscript browsers
+          cachedElements.textElement.innerHTML
         : null
       const tweetText = cachedElements.textElement
         ? cachedElements.textElement.textContent
         : null
+      // eslint-disable-next-line unicorn/prefer-dom-node-html-methods -- getHTML() unsupported in jsdom and older userscript browsers
       const elementHtml = (element as HTMLElement).innerHTML
 
       const replyCount = parseCount(
