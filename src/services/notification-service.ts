@@ -48,8 +48,12 @@ export const NotificationService = {
         'Content-Type': 'application/json',
       },
       body: data,
-    }).then(
-      (response) => {
+    })
+      .catch((error: unknown) => {
+        console.error('notifyDiscord: fetch error', error)
+        throw error
+      })
+      .then((response) => {
         if (!response.ok) {
           console.error('notifyDiscord: failed', response)
           throw new Error(
@@ -60,11 +64,6 @@ export const NotificationService = {
         if (callback) {
           callback(response)
         }
-      },
-      (error: unknown) => {
-        console.error('notifyDiscord: fetch error', error)
-        throw error
-      }
-    )
+      })
   },
 }

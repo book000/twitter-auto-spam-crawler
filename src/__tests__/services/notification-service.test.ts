@@ -26,7 +26,7 @@ describe('NotificationService', () => {
       const consoleSpy = jest.spyOn(console, 'log').mockImplementation(() => {})
 
       const testMessage = 'Test notification message'
-      NotificationService.notifyDiscord(testMessage)
+      const promise = NotificationService.notifyDiscord(testMessage)
 
       expect(mockFetch).toHaveBeenCalledWith(
         'https://discord.com/api/webhooks/test',
@@ -41,7 +41,7 @@ describe('NotificationService', () => {
         }
       )
 
-      await Promise.resolve()
+      await promise
       expect(consoleSpy).toHaveBeenCalledWith('notifyDiscord: success')
 
       consoleSpy.mockRestore()
@@ -79,9 +79,8 @@ describe('NotificationService', () => {
         .mockReturnValue('https://discord.com/api/webhooks/test')
       jest.spyOn(ConfigManager, 'getComment').mockReturnValue('')
 
-      NotificationService.notifyDiscord('Test message', mockCallback)
+      await NotificationService.notifyDiscord('Test message', mockCallback)
 
-      await Promise.resolve()
       expect(mockCallback).toHaveBeenCalledWith(mockResponse)
     })
 
