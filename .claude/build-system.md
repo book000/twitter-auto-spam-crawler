@@ -30,7 +30,7 @@ Array values (`@match`, `@grant`) produce one header line per entry. To change t
 
 ## Lint and format
 
-- `pnpm run lint` runs `lint:prettier` (`prettier --check src`), `lint:eslint` (`eslint . -c eslint.config.mjs`) and `lint:tsc` in parallel through `run-z`. `pnpm run fix` applies the Prettier and ESLint fixes.
+- `pnpm run lint` runs `lint:prettier` (`prettier --check src`), `lint:eslint` (`eslint . -c eslint.config.mjs`) and `lint:tsc` in parallel through `npm-run-all2` (`run-p`). `pnpm run fix` applies the Prettier and ESLint fixes.
 - `eslint.config.mjs` extends `@book000/eslint-config` and relaxes some rules for `src/__tests__/**` (for example non-null assertions, floating promises, empty functions; `camelcase` allows `GM_*`) and for `src/__mocks__/**` (`any` and top-level side effects).
 - Prettier settings are in `.prettierrc.yml`.
 
