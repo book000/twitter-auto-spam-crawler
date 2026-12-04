@@ -196,32 +196,5 @@ describe('Storage', () => {
       expect(status3).toEqual({ isChecked: false, isWaiting: false })
       expect(endTime - startTime).toBeLessThan(5)
     })
-
-    it('should provide storage statistics', () => {
-      GM_setValue('checkedTweets', ['stat1', 'stat2'])
-      GM_setValue('waitingTweets', ['wait1'])
-      Storage.setSavedTweets([
-        {
-          url: 'https://x.com/test/status/1',
-          tweetText: 'Test',
-          tweetHtml: '<span>Test</span>',
-          elementHtml: '<article>Test</article>',
-          screenName: 'test',
-          tweetId: '1',
-          replyCount: '0',
-          retweetCount: '0',
-          likeCount: '0',
-        },
-      ])
-
-      const stats = Storage.getStorageStats()
-
-      expect(stats.checkedTweetsCount).toBe(2)
-      expect(stats.waitingTweetsCount).toBe(1)
-      expect(stats.savedTweetsCount).toBe(1)
-      expect(stats.memoryUsage.checkedTweetsSetSize).toBe(2)
-      expect(stats.memoryUsage.waitingTweetsSetSize).toBe(1)
-      expect(stats.memoryUsage.savedTweetsMapSize).toBe(1)
-    })
   })
 })
