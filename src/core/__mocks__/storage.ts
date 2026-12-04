@@ -37,8 +37,6 @@ interface MockStorage {
   getTweetStatus: jest.MockedFunction<
     (tweetId: string) => { isChecked: boolean; isWaiting: boolean }
   >
-  getSavedTweetById: jest.MockedFunction<(tweetId: string) => Tweet | undefined>
-  getStorageStats: jest.MockedFunction<() => any>
 }
 
 const actualStorage =
@@ -152,23 +150,6 @@ const mockStorage: MockStorage = {
       }
     }
   ),
-
-  getSavedTweetById: jest.fn((tweetId: string): Tweet | undefined => {
-    return mockStorage.getSavedTweetsMap().get(tweetId)
-  }),
-
-  getStorageStats: jest.fn(() => {
-    return {
-      checkedTweetsCount: mockStorage.getCheckedTweetsSet().size,
-      waitingTweetsCount: mockStorage.getWaitingTweetsSet().size,
-      savedTweetsCount: mockStorage.getSavedTweetsMap().size,
-      memoryUsage: {
-        checkedTweetsSetSize: mockStorage.getCheckedTweetsSet().size,
-        waitingTweetsSetSize: mockStorage.getWaitingTweetsSet().size,
-        savedTweetsMapSize: mockStorage._savedTweetsMap?.size ?? 0,
-      },
-    }
-  }),
 }
 
 export const Storage = mockStorage

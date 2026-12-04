@@ -226,37 +226,4 @@ export class Storage {
           : waiting !== false),
     }
   }
-
-  /** Finds a saved tweet by ID, or `undefined` if it is not saved. */
-  static getSavedTweetById(tweetId: string): Tweet | undefined {
-    return Storage.getSavedTweetsMap().get(tweetId)
-  }
-
-  /**
-   * Gets the number of checked, waiting and saved tweets, plus the sizes of the
-   * queue snapshots and saved-tweet cache.
-   */
-  static getStorageStats(): {
-    checkedTweetsCount: number
-    waitingTweetsCount: number
-    savedTweetsCount: number
-    memoryUsage: {
-      checkedTweetsSetSize: number
-      waitingTweetsSetSize: number
-      savedTweetsMapSize: number
-    }
-  } {
-    const checked = Storage.getCheckedTweetsSet()
-    const waiting = Storage.getWaitingTweetsSet()
-    return {
-      checkedTweetsCount: checked.size,
-      waitingTweetsCount: waiting.size,
-      savedTweetsCount: Storage.getSavedTweetsMap().size,
-      memoryUsage: {
-        checkedTweetsSetSize: checked.size,
-        waitingTweetsSetSize: waiting.size,
-        savedTweetsMapSize: Storage._savedTweetsMap?.size ?? 0,
-      },
-    }
-  }
 }
