@@ -235,10 +235,10 @@ importers:
         version: 6.0.3
       webpack:
         specifier: 5.113.0
-        version: 5.113.0(uglify-js@3.19.3)(webpack-cli@7.3.2)
+        version: 5.113.0(uglify-js@3.19.3)(webpack-cli@7.3.3)
       webpack-cli:
-        specifier: 7.3.2
-        version: 7.3.2(js-yaml@5.5.0)(json5@2.2.3)(webpack@5.113.0)
+        specifier: 7.3.3
+        version: 7.3.3(js-yaml@5.5.0)(json5@2.2.3)(webpack@5.113.0)
 
 packages:
 
@@ -2732,8 +2732,8 @@ packages:
     resolution: {integrity: sha512-BMhLD/Sw+GbJC21C/UgyaZX41nPt8bUTg+jWyDeg7e7YN4xOM05YPSIXceACnXVtqyEw/LMClUQMtMZ+PGGpqQ==}
     engines: {node: '>=20'}
 
-  webpack-cli@7.3.2:
-    resolution: {integrity: sha512-YHSjpICQcu4cWsz0KsQVDrXuCYPs2O4r7TqY3tIZEiriAzaYKm9C9Lm87BRTmnR9m5wX8C1ivnGz/b3P+LKPzw==}
+  webpack-cli@7.3.3:
+    resolution: {integrity: sha512-oAceugsrptqM8+nPAfIh0MNBAbdm16PnH/+cOoLn1i9LZZU7jztYiqpcQm+ixlM/8lNCNtUPRdg9hYgLdwklsw==}
     engines: {node: '>=20.9.0'}
     hasBin: true
     peerDependencies:
@@ -5191,7 +5191,7 @@ snapshots:
       jest-worker: 27.5.1
       schema-utils: 4.8.6(webpack@5.113.0)
       terser: 5.51.4
-      webpack: 5.113.0(uglify-js@3.19.3)(webpack-cli@7.3.2)
+      webpack: 5.113.0(uglify-js@3.19.3)(webpack-cli@7.3.3)
     optionalDependencies:
       uglify-js: 3.19.3
 
@@ -5415,7 +5415,7 @@ snapshots:
       ajv-formats: 3.0.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
-      webpack: 5.113.0(uglify-js@3.19.3)(webpack-cli@7.3.2)
+      webpack: 5.113.0(uglify-js@3.19.3)(webpack-cli@7.3.3)
 
   semver@6.3.2: {}
 
@@ -5581,7 +5581,7 @@ snapshots:
       picomatch: 4.0.7
       source-map: 0.7.6
       typescript: 6.0.3
-      webpack: 5.113.0(uglify-js@3.19.3)(webpack-cli@7.3.2)
+      webpack: 5.113.0(uglify-js@3.19.3)(webpack-cli@7.3.3)
 
   type-check@0.4.0:
     dependencies:
@@ -5676,14 +5676,14 @@ snapshots:
 
   webidl-conversions@8.0.1: {}
 
-  webpack-cli@7.3.2(js-yaml@5.5.0)(json5@2.2.3)(webpack@5.113.0):
+  webpack-cli@7.3.3(js-yaml@5.5.0)(json5@2.2.3)(webpack@5.113.0):
     dependencies:
       '@discoveryjs/json-ext': 1.1.0
       commander: 14.0.3
       envinfo: 7.21.0
       interpret: 3.1.1
       rechoir: 1.0.0
-      webpack: 5.113.0(uglify-js@3.19.3)(webpack-cli@7.3.2)
+      webpack: 5.113.0(uglify-js@3.19.3)(webpack-cli@7.3.3)
       webpack-merge: 6.0.1
     optionalDependencies:
       js-yaml: 5.5.0
@@ -5697,7 +5697,7 @@ snapshots:
 
   webpack-sources@3.7.1: {}
 
-  webpack@5.113.0(uglify-js@3.19.3)(webpack-cli@7.3.2):
+  webpack@5.113.0(uglify-js@3.19.3)(webpack-cli@7.3.3):
     dependencies:
       '@types/estree': 1.0.11
       '@types/json-schema': 7.0.15
@@ -5716,7 +5716,7 @@ snapshots:
       watchpack: 2.6.4
       webpack-sources: 3.7.1
     optionalDependencies:
-      webpack-cli: 7.3.2(js-yaml@5.5.0)(json5@2.2.3)(webpack@5.113.0)
+      webpack-cli: 7.3.3(js-yaml@5.5.0)(json5@2.2.3)(webpack@5.113.0)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
