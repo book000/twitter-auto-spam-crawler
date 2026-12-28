@@ -36,8 +36,11 @@ export const PageErrorHandler = {
   async handlePageError(
     pageName: string,
     methodNameOrError: unknown,
+    // The second argument is overloaded (method name or error), so the trailing
+    // arguments cannot be merged into one options object without changing every caller.
+    // eslint-disable-next-line unicorn/prefer-options-parameter
     errorOrOptions?: any,
-    optionsArg?: PageErrorOptions
+    optionsArg: PageErrorOptions = {}
   ): Promise<void> {
     let methodName: string
     let error: unknown
@@ -46,7 +49,7 @@ export const PageErrorHandler = {
     if (typeof methodNameOrError === 'string') {
       methodName = methodNameOrError
       error = errorOrOptions
-      options = optionsArg ?? {}
+      options = optionsArg
     } else {
       methodName = PageErrorHandler._getCallerName()
       error = methodNameOrError

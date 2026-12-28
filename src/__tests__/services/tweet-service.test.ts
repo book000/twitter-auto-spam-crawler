@@ -394,7 +394,7 @@ describe('TweetService', () => {
       const tweets = Array.from(
         { length: THRESHOLDS.SAVED_TWEETS_LIMIT + 1 },
         (_, index) => ({
-          tweetId: index.toString(),
+          tweetId: String(index),
         })
       )
 
@@ -409,7 +409,7 @@ describe('TweetService', () => {
       const tweets = Array.from(
         { length: THRESHOLDS.SAVED_TWEETS_LIMIT - 1 },
         (_, index) => ({
-          tweetId: index.toString(),
+          tweetId: String(index),
         })
       )
 
@@ -424,7 +424,7 @@ describe('TweetService', () => {
       const tweets = Array.from(
         { length: THRESHOLDS.SAVED_TWEETS_LIMIT },
         (_, index) => ({
-          tweetId: index.toString(),
+          tweetId: String(index),
         })
       )
 
@@ -648,8 +648,8 @@ describe('TweetService', () => {
           elementHtml: '<article>Boundary</article>',
           screenName: 'user1',
           tweetId: '1',
-          replyCount: THRESHOLDS.REPLY_COUNT.toString(), // Exactly at threshold
-          retweetCount: THRESHOLDS.RETWEET_COUNT.toString(), // Exactly at threshold
+          replyCount: String(THRESHOLDS.REPLY_COUNT), // Exactly at threshold
+          retweetCount: String(THRESHOLDS.RETWEET_COUNT), // Exactly at threshold
           likeCount: '100',
         },
       ]
