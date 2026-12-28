@@ -1,3 +1,10 @@
 {
-  "extends": ["github>book000/templates//renovate/base-public"]
+  "extends": ["github>book000/templates//renovate/base-public"],
+  "packageRules": [
+    {
+      "description": "ts-loader 10 requires TypeScript 7.1+, which this repository cannot use yet. Remove this rule when TypeScript is upgraded to 7",
+      "matchPackageNames": ["ts-loader"],
+      "allowedVersions": "<10"
+    }
+  ]
 }
