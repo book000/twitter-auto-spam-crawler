@@ -229,16 +229,16 @@ importers:
         version: 29.4.16(@babel/core@7.29.19(supports-color@8.1.1))(@jest/transform@30.5.2(supports-color@8.1.1))(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.19(supports-color@8.1.1))(supports-color@8.1.1))(jest-util@30.5.1)(jest@30.5.2(@types/node@26.6.12)(supports-color@8.1.1))(typescript@6.0.3)
       ts-loader:
         specifier: 9.6.2
-        version: 9.6.2(typescript@6.0.3)(webpack@5.114.4)
+        version: 9.6.2(typescript@6.0.3)(webpack@5.114.5)
       typescript:
         specifier: 6.0.3
         version: 6.0.3
       webpack:
-        specifier: 5.114.4
-        version: 5.114.4(uglify-js@3.19.3)(webpack-cli@8.0.0)
+        specifier: 5.114.5
+        version: 5.114.5(uglify-js@3.19.3)(webpack-cli@8.0.0)
       webpack-cli:
         specifier: 8.0.0
-        version: 8.0.0(js-yaml@5.6.0)(json5@2.2.3)(webpack@5.114.4)
+        version: 8.0.0(js-yaml@5.6.0)(json5@2.2.3)(webpack@5.114.5)
 
 packages:
 
@@ -2072,8 +2072,8 @@ packages:
   minimist@1.2.8:
     resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
 
-  minimizer-webpack-plugin@5.16.1:
-    resolution: {integrity: sha512-GTAiZx8Bhk8J2chYwvErMUKUvXc1JFs4FVgCAYpI7KJjlM/Eyd2iuLbbtK/wJ2CaP28Bpj3ALMglESW930wE1g==}
+  minimizer-webpack-plugin@5.16.3:
+    resolution: {integrity: sha512-zNLr2mFgEdxh82a73iYXiTWcEPAJwUwDxcwVIjOchnVeqmD+MGaLTrdNfVAZp3+I5j0GGFMV0kGcZ5T5W3kk8A==}
     engines: {node: '>= 10.13.0'}
     peerDependencies:
       '@minify-html/node': '*'
@@ -2366,8 +2366,8 @@ packages:
     resolution: {integrity: sha512-xAg7SOnEhrm5zI3puOOKyy1OMcMlIJZYNJY7xLBwSze0UjhPLnWfj2GF2EpT0jmzaJKIWKHLsaSSajf35bcYnA==}
     engines: {node: '>=v12.22.7'}
 
-  schema-utils@4.8.7:
-    resolution: {integrity: sha512-TL0+BLZQMYoG5cSl7jn7SnQKYXMZPrffVBvvQHI47awo/mYo708xdEepGvK6LZ+Y1in9lo7EfcrO7R//OQifZQ==}
+  schema-utils@4.8.8:
+    resolution: {integrity: sha512-wwFYd8/1KlKvV3MV5zGIr0EjWXyex+2OMrtQSDmhtQDLOYeTpW03esDLL5gYpkSeu8umKhz/0yn5XeO5LHV60g==}
     engines: {node: '>= 10.13.0'}
     hasBin: true
     peerDependencies:
@@ -2693,8 +2693,8 @@ packages:
     resolution: {integrity: sha512-b4GEBcvmxmkU8v5be9hcdtEKgV7TvtToOhCR/RZN2yqA5M02lAH00v1f7JzUhhmgcsrXFQXOYIeyHzdhHzItvQ==}
     engines: {node: '>=10.13.0'}
 
-  webpack@5.114.4:
-    resolution: {integrity: sha512-GxrIRtYblZdYnP29h0N/WMG10+2E4vqrsEJV60VPKFitXF4xfUlFF4I9KZviOe1YzNHrIME4Q2N8tIfcCAWw4g==}
+  webpack@5.114.5:
+    resolution: {integrity: sha512-F9lDJQ86MTByGPG4GBbv1h+beOVnSJ3JNNc34RJ8qviAzV9XHAqOa8UlsFIeZ/k6Og3cGDpmAa2YbHfCKUQe+w==}
     engines: {node: '>=10.13.0'}
     hasBin: true
     peerDependencies:
@@ -4973,12 +4973,12 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  minimizer-webpack-plugin@5.16.1(uglify-js@3.19.3)(webpack@5.114.4):
+  minimizer-webpack-plugin@5.16.3(uglify-js@3.19.3)(webpack@5.114.5):
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.7(webpack@5.114.4)
+      schema-utils: 4.8.8(webpack@5.114.5)
       terser: 5.51.4
-      webpack: 5.114.4(uglify-js@3.19.3)(webpack-cli@8.0.0)
+      webpack: 5.114.5(uglify-js@3.19.3)(webpack-cli@8.0.0)
     optionalDependencies:
       uglify-js: 3.19.3
 
@@ -5191,14 +5191,14 @@ snapshots:
     dependencies:
       xmlchars: 2.2.0
 
-  schema-utils@4.8.7(webpack@5.114.4):
+  schema-utils@4.8.8(webpack@5.114.5):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.20.0
       ajv-formats: 3.0.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
-      webpack: 5.114.4(uglify-js@3.19.3)(webpack-cli@8.0.0)
+      webpack: 5.114.5(uglify-js@3.19.3)(webpack-cli@8.0.0)
 
   semver@6.3.2: {}
 
@@ -5358,13 +5358,13 @@ snapshots:
       babel-jest: 30.5.2(@babel/core@7.29.19(supports-color@8.1.1))(supports-color@8.1.1)
       jest-util: 30.5.1
 
-  ts-loader@9.6.2(typescript@6.0.3)(webpack@5.114.4):
+  ts-loader@9.6.2(typescript@6.0.3)(webpack@5.114.5):
     dependencies:
       chalk: 4.1.2
       picomatch: 4.0.7
       source-map: 0.7.6
       typescript: 6.0.3
-      webpack: 5.114.4(uglify-js@3.19.3)(webpack-cli@8.0.0)
+      webpack: 5.114.5(uglify-js@3.19.3)(webpack-cli@8.0.0)
 
   type-check@0.4.0:
     dependencies:
@@ -5460,12 +5460,12 @@ snapshots:
 
   webidl-conversions@8.0.1: {}
 
-  webpack-cli@8.0.0(js-yaml@5.6.0)(json5@2.2.3)(webpack@5.114.4):
+  webpack-cli@8.0.0(js-yaml@5.6.0)(json5@2.2.3)(webpack@5.114.5):
     dependencies:
       '@discoveryjs/json-ext': 1.1.0
       commander: 15.1.0
       envinfo: 7.21.0
-      webpack: 5.114.4(uglify-js@3.19.3)(webpack-cli@8.0.0)
+      webpack: 5.114.5(uglify-js@3.19.3)(webpack-cli@8.0.0)
       webpack-merge: 6.0.1
     optionalDependencies:
       js-yaml: 5.6.0
@@ -5479,7 +5479,7 @@ snapshots:
 
   webpack-sources@3.8.0: {}
 
-  webpack@5.114.4(uglify-js@3.19.3)(webpack-cli@8.0.0):
+  webpack@5.114.5(uglify-js@3.19.3)(webpack-cli@8.0.0):
     dependencies:
       '@types/estree': 1.0.11
       '@types/json-schema': 7.0.15
@@ -5492,13 +5492,13 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.12
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.16.1(uglify-js@3.19.3)(webpack@5.114.4)
-      schema-utils: 4.8.7(webpack@5.114.4)
+      minimizer-webpack-plugin: 5.16.3(uglify-js@3.19.3)(webpack@5.114.5)
+      schema-utils: 4.8.8(webpack@5.114.5)
       tapable: 2.3.6
       watchpack: 2.6.4
       webpack-sources: 3.8.0
     optionalDependencies:
-      webpack-cli: 8.0.0(js-yaml@5.6.0)(json5@2.2.3)(webpack@5.114.4)
+      webpack-cli: 8.0.0(js-yaml@5.6.0)(json5@2.2.3)(webpack@5.114.5)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
